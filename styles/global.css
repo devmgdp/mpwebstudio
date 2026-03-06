@@ -1,0 +1,134 @@
+/*==========================
+    # Global Variables
+==========================*/
+
+:root {
+  --bg: #03070b;
+  --accent: #00f2ff;
+  --accent-dark: #008a91;
+  --text: #e0e0e0;
+  --glass: rgba(255, 255, 255, 0.03);
+  --border: rgba(255, 255, 255, 0.08);
+}
+
+
+/* Style All Items */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  cursor: none;
+  scrollbar-width: thin;
+  scrollbar-color: var(--accent) #03070b;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+html { scroll-behavior: smooth; }
+
+html.lenis, html.lenis body {
+  height: auto;
+}
+
+
+
+/*==========================
+    # Scrollbar
+==========================*/
+
+::-webkit-scrollbar {
+    width: 10px;
+    background-color: #03070b;
+}
+
+::-webkit-scrollbar-track {
+    background: #03070b;
+    border-left: 1px solid var(--border);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #03070b 0%, var(--accent) 50%, #03070b 100%);
+    border-radius: 5px;
+    border: 2px solid #03070b; 
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--accent);
+    box-shadow: 0 0 10px var(--accent);
+}
+
+
+
+/*=================================
+    # Butter Smooth Navigation
+=================================*/
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
+}
+
+
+
+/*=========================
+    # Background Body
+=========================*/
+
+.bg-grid {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 50px 50px;
+  mask-image: radial-gradient(circle at center, black, transparent 80%);
+  z-index: -1;
+  opacity: 0.3;
+}
+
+
+
+/*=================
+    # Cursor
+=================*/
+
+.cursor {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 10000;
+}
+
+.cursor-follower {
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: 0.15s ease-out;
+}
