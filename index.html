@@ -3,9 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Meta Description otimizada para o Google Ads e Busca Orgânica -->
     <meta
       name="description"
-      content="Transformamos negócios invisíveis em máquinas de vendas com sites de alta performance, design futurista e estratégias de SEO local. Solicite seu orçamento."
+      content="MP Web Studio: Transformamos negócios em máquinas de vendas com sites de alta performance, design futurista e estratégias de SEO. Peça seu orçamento!"
     />
     <meta property="og:title" content="MP Web Studio | Design de Elite" />
     <meta
@@ -13,14 +14,18 @@
       content="Seu comércio local dominando a região com velocidade extrema e design moderno."
     />
 
-    <title>MP Web Studio | Sites Profissionais</title>
+    <title>MP Web Studio | Sites Profissionais de Elite</title>
     <link rel="stylesheet" href="styles/style.css" />
     <link rel="stylesheet" href="styles/media_querys.css" />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700;900&display=swap"
       rel="stylesheet"
     />
-    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <!-- Carregamento do Lottie com Defer para não travar o render -->
+    <script
+      src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"
+      defer
+    ></script>
   </head>
   <body>
     <div class="cursor"></div>
@@ -38,7 +43,7 @@
         <li><a href="#contato" class="btn-nav">Orçamento</a></li>
       </ul>
 
-      <div class="menu-toggle" id="mobile-menu">
+      <div class="menu-toggle" id="mobile-menu" aria-label="Abrir menu">
         <span class="bar"></span>
         <span class="bar"></span>
         <span class="bar"></span>
@@ -71,13 +76,13 @@
 
       <section class="stats">
         <div class="stat-card" data-speed="0.1">
-          <div class="stat-icon">🔍</div>
+          <div class="stat-icon" aria-hidden="true">🔍</div>
           <h2 class="counter">81</h2>
           <span class="unit">%</span>
           <p>das decisões de compra começam em um motor de busca.</p>
         </div>
         <div class="stat-card" data-speed="0.2">
-          <div class="stat-icon">🎨</div>
+          <div class="stat-icon" aria-hidden="true">🎨</div>
           <h2 class="counter">94</h2>
           <span class="unit">%</span>
           <p>dos usuários julgam a confiança da empresa pelo design.</p>
@@ -113,17 +118,21 @@
       <section id="portfolio" class="portfolio">
         <h2 class="section-title">Projetos de <span>Elite</span></h2>
         <div class="grid-portfolio" id="portfolio-grid">
+          <!-- Card 1 -->
           <div class="project-card">
             <div
               class="project-img"
+              role="img"
+              aria-label="Preview do site da Barbearia Estillo"
               style="
-                background-image: url(&quot;https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&quot;);
+                background-image: url(&quot;img/barbearia-home.png&quot;);
               "
             >
               <div class="project-overlay">
                 <span
                   ><a
                     target="_blank"
+                    rel="noopener"
                     href="https://devmgdp.github.io/barbearia-estillo-responsive/"
                     >Ver Projeto</a
                   ></span
@@ -132,17 +141,22 @@
             </div>
             <h3>Site Profissional para barbearia</h3>
           </div>
+
+          <!-- Card 2 -->
           <div class="project-card">
             <div
               class="project-img"
+              role="img"
+              aria-label="Preview do site Bittencourt Advocacia"
               style="
-                background-image: url(&quot;https://images.unsplash.com/photo-1589829545856-d10d557cf95f?q=80&w=800&quot;);
+                background-image: url(&quot;img/advocacia-home.png&quot;);
               "
             >
               <div class="project-overlay">
                 <span
                   ><a
                     target="_blank"
+                    rel="noopener"
                     href="https://devmgdp.github.io/bittencourt-associados/"
                     >Ver Projeto</a
                   ></span
@@ -151,39 +165,53 @@
             </div>
             <h3>Site Institucional Advocacia</h3>
           </div>
+
+          <!-- Card 3 -->
           <div class="project-card hidden">
             <div
               class="project-img"
+              role="img"
+              aria-label="Preview e-commerce Lumina Velas"
               style="
-                background-image: url(&quot;https://images.unsplash.com/photo-1596568840418-5f4db2029de0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&quot;);
+                background-image: url(&quot;img/lumina-home.png&quot;);
               "
             >
               <div class="project-overlay">
                 <span
-                  ><a href="https://devmgdp.github.io/lumina-velas-responsive/"
+                  ><a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://devmgdp.github.io/lumina-velas-responsive/"
                     >Ver Projeto</a
                   ></span
                 >
               </div>
             </div>
-            <h3>E-commerce Lunina Velas</h3>
+            <h3>E-commerce Lumina Velas</h3>
           </div>
+
+          <!-- Card 4 -->
           <div class="project-card hidden">
             <div
               class="project-img"
+              role="img"
+              aria-label="Preview projeto Luxwatch"
               style="
-                background-image: url(&quot;https://github.com/devmgdp/luxwatch/blob/main/screenshots/category.png?raw=true&quot;);
+                background-image: url(&quot;img/luxwatch-category.png&quot;);
               "
             >
               <div class="project-overlay">
                 <span
-                  ><a href="https://luxwatch-8ysj.onrender.com/"
+                  ><a
+                    target="_blank"
+                    rel="noopener"
+                    href="https://luxwatch-8ysj.onrender.com/"
                     >Ver Projeto</a
                   ></span
                 >
               </div>
             </div>
-            <h3>Renderização de links promocionais - Mercado Livre</h3>
+            <h3>Renderização Promocional - ML</h3>
           </div>
         </div>
         <div class="load-more-container">
@@ -193,7 +221,6 @@
 
       <section class="testimonials">
         <h2 class="section-title">O que dizem <span>nossos clientes</span></h2>
-
         <div class="testimonial-slider">
           <div class="testimonial-container">
             <div class="testimonial-card active">
@@ -207,7 +234,6 @@
                 <span>Proprietária de Empresa</span>
               </div>
             </div>
-
             <div class="testimonial-card">
               <div class="quote-icon">“</div>
               <p>
@@ -220,14 +246,13 @@
               </div>
             </div>
           </div>
-
           <div class="testimonial-controls">
-            <button id="prev-test">←</button>
+            <button id="prev-test" aria-label="Depoimento anterior">←</button>
             <div class="dots">
               <span class="dot active"></span>
               <span class="dot"></span>
             </div>
-            <button id="next-test">→</button>
+            <button id="next-test" aria-label="Próximo depoimento">→</button>
           </div>
         </div>
       </section>
@@ -235,14 +260,12 @@
       <section id="contato" class="contact">
         <div class="contact-box">
           <h2>O próximo nível começa <span>agora.</span></h2>
-          <!-- Adicionado Action e Method -->
           <form
             id="contact-form"
             action="https://formspree.io/f/xlgpebpn"
             method="POST"
           >
             <div class="input-group">
-              <!-- O atributo 'name' é essencial para o Formspree identificar os dados -->
               <input
                 type="text"
                 id="name"
@@ -307,12 +330,12 @@
       <div class="footer-bottom">
         <div class="footer-line"></div>
         <div class="bottom-content">
-          <p>&copy; 2024 MP Web Studio. Desenvolvido por @mgdp07</p>
-          <div class="social-icons"></div>
+          <p>&copy; 2026 MP Web Studio. Desenvolvido por @mgdp07</p>
         </div>
       </div>
     </footer>
 
+    <!-- Scripts -->
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
     <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
